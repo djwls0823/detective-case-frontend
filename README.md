@@ -17,6 +17,7 @@
 ## 🎮 실제 게임 플레이 화면
 
 ### 1. 초기 화면 및 사건 선택
+<img width="1869" height="963" alt="image" src="https://github.com/user-attachments/assets/68c69b6b-f39c-4800-a7b6-f359d46545ec" />
 
 ### 2. 사건 브리핑
 
