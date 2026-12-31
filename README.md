@@ -16,8 +16,6 @@
 
 ## 🎮 실제 게임 플레이 화면
 
-## 🎮 실제 게임 플레이 화면
-
 | 초기 화면 | 사건 선택 |
 | :---: | :---: |
 | <img width="400" alt="초기 화면" src="https://github.com/user-attachments/assets/68c69b6b-f39c-4800-a7b6-f359d46545ec" /> | <img width="400" alt="사건 선택" src="https://github.com/user-attachments/assets/448d91c8-561b-4a4e-a35a-115df5d78856" /> |
