@@ -18,19 +18,22 @@
 
 ### 1. 초기 화면 및 사건 선택
 <img width="1869" height="963" alt="image" src="https://github.com/user-attachments/assets/68c69b6b-f39c-4800-a7b6-f359d46545ec" />
-
+<img width="1869" height="965" alt="image" src="https://github.com/user-attachments/assets/448d91c8-561b-4a4e-a35a-115df5d78856" />
 ### 2. 사건 브리핑
-
+<img width="1867" height="962" alt="image" src="https://github.com/user-attachments/assets/3c9cdd09-3ad0-496e-98b1-a794382b98af" />
 ### 3. 용의자 심문
-
+<img width="1868" height="961" alt="image" src="https://github.com/user-attachments/assets/97aabfee-0c48-4214-a87d-1691c4881b18" />
+<img width="1869" height="965" alt="image" src="https://github.com/user-attachments/assets/4bc73900-01c0-429d-a53e-acfb29079e33" />
+<img width="1870" height="965" alt="image" src="https://github.com/user-attachments/assets/4feff8cf-1ba2-4b41-aded-c2bfc985eaee" />
+<img width="1869" height="964" alt="image" src="https://github.com/user-attachments/assets/84e5282a-6704-4816-bc7b-ca87b561af38" />
 ### 4. 증거 노트
-
+<img width="1869" height="965" alt="image" src="https://github.com/user-attachments/assets/b73ec5b1-64e6-4fc2-b831-a143863142e7" />
 ### 5. 힌트
-
+<img width="1870" height="964" alt="image" src="https://github.com/user-attachments/assets/8d06b193-c437-46d8-a0a6-7dde563a8181" />
 ### 6. 최종 답안 제출
-
+<img width="1854" height="965" alt="image" src="https://github.com/user-attachments/assets/ac1a8762-4755-4463-b8a2-1128c2a79140" />
 ### 7. 사건 해결 결과
-
+<img width="1868" height="963" alt="detective-case-result-redacted" src="https://github.com/user-attachments/assets/b30d8a1b-4b58-48ad-9ca2-5ddf3724515f" />
 ---
 
 ## 🛠 기술 스택
